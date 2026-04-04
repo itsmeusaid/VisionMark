@@ -1,0 +1,9 @@
+{
+    "admin_password": "admin",
+    "subjects": {
+        "Mathematics": "math123",
+        "Physics": "phy456",
+        "AAM": "AAM01",
+        "CPE": "CPE01"
+    }
+}

@@ -1,0 +1,7 @@
+backend/service_account.json
+backend/student_faces/
+backend/venv/
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.env
